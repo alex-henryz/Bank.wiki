@@ -1,7 +1,8 @@
 #Målanalys
 
  Företag
-`En kort beskrivning av företaget`
+`En kort beskrivning av företaget` 
+
 Deltagare
 
 > Namnet på gruppens deltagare, och eventuella roller dessa har
