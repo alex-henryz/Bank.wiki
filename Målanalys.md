@@ -1,27 +1,22 @@
-#Målanalys
 
- Företag  
+Företag
 >En kort beskrivning av företaget
 
-Deltagare
-
-> Namnet på gruppens deltagare, och eventuella roller dessa har
-
-1.3 Målgrupper och deras mål
+Målgrupper och deras mål
 
 >En kort beskrivning av de målgrupper ni identifierat och deras mål
 
-1.4 Företagets mål
+Företagets mål
 
 >En kort beskrivning av företagets mål
 
-1.5 Eventuella konflikter mellan målen
+Eventuella konflikter mellan målen
 
 >Beskriv vad ni hittar för konflikter mellan företagets och målgruppernas mål, och ge förslag på
 
->hur ni kan undvika eller minska desssa.
+>hur ni kan undvika eller minska dessa.
 
-1.6 Lärdomar & reflektioner
+Lärdomar & reflektioner
 
 >Vad har ni lärt er av uppgiften? (inte nödvändigtvis kopplat till gränssnittsdesign). Finns det
 
