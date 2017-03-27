@@ -9,7 +9,7 @@
 
 ## Företagets mål
 
->En kort beskrivning av företagets mål
+### En kort beskrivning av företagets mål  
 Företagets mål är att förse de mindre teknikliterära människorna i vårt samhälle med en enkel men kraftfull bank applikation som kan hjälpa alla från pensionärer till funktionshindrade. 
 
 ## Eventuella konflikter mellan målen
